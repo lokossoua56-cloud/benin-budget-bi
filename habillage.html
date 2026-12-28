@@ -1,0 +1,43 @@
+
+<style>
+body{font-family:system-ui,sans-serif;background:#f3f6f4}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.g div{background:#fff;border:1px solid #dbe3de;padding:8px;font-size:.75rem}
+.g b{display:block;font-size:1.2rem}
+nav{display:flex;gap:6px;position:sticky;top:0;background:#f3f6f4;padding:8px 0}
+button{flex:1;padding:10px 2px;border:1px solid #0b6b46;background:#fff;color:#0b6b46}
+button.on{background:#0b6b46;color:#fff}
+</style>
+<script>
+const tab=document.querySelector('table'), g=document.createElement('div');
+g.className='g';
+[...tab.rows].slice(1).forEach(r=>{
+  const c=[...r.cells].map(x=>x.textContent);
+  g.innerHTML+=`<div>${c[0]}<b>${c[2]}</b>${c[3]}<br>2021 : ${c[1]}</div>`;
+});
+tab.replaceWith(g);
+const nav=document.createElement('nav'); g.after(nav);
+const secs=[], btns=[];
+const voir=n=>secs.forEach((s,i)=>{s.hidden=i!==n; btns[i].className=i===n?'on':'';});
+document.querySelectorAll('h2').forEach((h,i)=>{
+  const s=document.createElement('section'); h.before(s);
+  let e=h;
+  do { const n=e.nextElementSibling; s.append(e); e=n; }
+  while(e && !['H2','P','STYLE','SCRIPT'].includes(e.tagName));
+  const b=document.createElement('button');
+  b.textContent=['Recettes','Dépenses','Trésorerie'][i];
+  b.onclick=()=>voir(i); nav.append(b); secs.push(s); btns.push(b);
+});
+document.querySelectorAll('h3,th').forEach(el=>{
+  const t=el.firstChild;
+  if(t) t.textContent=t.textContent.replace('Impots','Impôts').replace('Tresor','Trésor')
+    .replace('budgetaires','budgétaires').replace('interieur','intérieur').replace('exterieur','extérieur');
+});
+document.querySelectorAll('h3 small').forEach(s=>{
+  if(s.textContent==='-100,0 %') s.textContent='aucun montant en 2023';
+});
+const note=document.createElement('small');
+note.textContent='Budget général seul. Les totaux en haut incluent aussi le budget annexe (FNRB) et les comptes d’affectation spéciale.';
+secs[0].append(note);
+voir(0);
+</script>

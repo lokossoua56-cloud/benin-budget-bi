@@ -43,3 +43,5 @@
 **Sources :** lois de règlement n° 2023-02 (gestion 2021) et n° 2025-21 (gestion 2023).
 
 **Author / Auteur :** Abel Lokossou
+
+[Dashboard (EN)](https://lokossoua56-cloud.github.io/benin-budget-bi/en.html)

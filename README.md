@@ -38,6 +38,8 @@
 
 `python dashboard.py` (génère `dashboard/index.html`)
 
+`python en.py` (version anglaise, à partir de `docs/index.html`)
+
 **Tools / Outils :** Python, SQL, HTML/CSS/JavaScript, Git, Termux.
 
 **Sources :** lois de règlement n° 2023-02 (gestion 2021) et n° 2025-21 (gestion 2023).

@@ -9,3 +9,14 @@ Montants en milliards FCFA courants.
 Outils : Python, SQL, HTML/CSS/JavaScript (sous Termux).
 Sources : lois de règlement n° 2023-02 et n° 2025-21.
 Auteur : Abel Lokossou
+
+## Voir le tableau de bord
+
+https://lokossoua56-cloud.github.io/benin-budget-bi/
+
+## Contenu
+
+- `data/` : données extraites
+- `charger.sql` : script SQL
+- `dashboard.py` : génération de la page
+- `docs/` : version publiée en ligne

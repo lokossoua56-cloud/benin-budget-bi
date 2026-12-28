@@ -1,6 +1,6 @@
 # Benin State Budget / Budget de l’État du Bénin (2021 vs 2023)
 
-**Live dashboard / Tableau de bord (FR)** : https://lokossoua56-cloud.github.io/benin-budget-bi/
+**Live dashboard / Tableau de bord** : [English](https://lokossoua56-cloud.github.io/benin-budget-bi/en.html) · [Français](https://lokossoua56-cloud.github.io/benin-budget-bi/)
 
 ## English
 
@@ -44,4 +44,3 @@
 
 **Author / Auteur :** Abel Lokossou
 
-[Dashboard (EN)](https://lokossoua56-cloud.github.io/benin-budget-bi/en.html)

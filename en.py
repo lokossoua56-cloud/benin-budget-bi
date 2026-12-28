@@ -8,7 +8,7 @@ T = {
  'Bénin : le déficit est passé de 379,7 à 128,4 milliards FCFA': 'Benin: the deficit fell from 379.7 to 128.4 billion CFA francs',
  'Exécution du budget de l’État, 2021 et 2023. Montants en milliards FCFA courants.': 'State budget execution, 2021 and 2023. Amounts in billion CFA francs, current prices.',
  'Budget général seul. Les totaux en haut incluent aussi le budget annexe (FNRB) et les comptes d’affectation spéciale.': 'General budget only. The totals at the top also include the annexed budget (FNRB pension fund) and the special accounts.',
- 'Sources : lois de règlement n° 2023-02 et n° 2025-21. Analyse : Abel Lokossou.': 'Sources: budget settlement laws no. 2023-02 and no. 2025-21. Analysis: Abel Lokossou.',
+ 'Sources : lois de règlement n° 2023-02 et n° 2025-21. Analyse : Assivoin Koffi Abel LOKOSSOU.': 'Sources: budget settlement laws no. 2023-02 and no. 2025-21. Analysis: Assivoin Koffi Abel LOKOSSOU.',
  'Recettes du budget général': 'General budget revenue',
  'Dépenses du budget général': 'General budget expenditure',
  'Trésorerie 2023': 'Cash and financing 2023',

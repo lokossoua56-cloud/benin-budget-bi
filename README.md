@@ -44,5 +44,5 @@
 
 **Sources :** lois de règlement n° 2023-02 (gestion 2021) et n° 2025-21 (gestion 2023).
 
-**Author / Auteur :** Abel Lokossou
+**Author / Auteur :** Assivoin Koffi Abel LOKOSSOU
 

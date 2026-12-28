@@ -60,7 +60,7 @@ page = f'''<!doctype html><html lang="fr"><meta charset="utf-8">
 <h2>Recettes du budget général</h2>{barres("recettes")}
 <h2>Dépenses du budget général</h2>{barres("depenses")}
 <h2>Trésorerie 2023</h2><table>{treso}</table>
-<p><small>Sources : lois de règlement n° 2023-02 et n° 2025-21. Analyse : Abel Lokossou.</small></p>'''
+<p><small>Sources : lois de règlement n° 2023-02 et n° 2025-21. Analyse : Assivoin Koffi Abel LOKOSSOU.</small></p>'''
 
 open('dashboard/index.html','w',encoding='utf-8').write(page)
 print('Dashboard cree')
